@@ -52,11 +52,11 @@ I am an Economics graduate from Nova SBE. My main interests are in Macroeconomic
     <a href="/fuel-prices/" class="project-thumb"><img src="/fuel-prices/card.png" alt="Price of a litre of diesel split into crude oil, refining and margins, and taxes"></a>
     <div class="project-body">
       <h3><a href="/fuel-prices/">Fuel Prices in Portugal</a></h3>
-      <p>Are petrol stations quick to raise prices and slow to cut them? With weekly data since 2019, cuts take a bit longer to arrive but end up about the same size as rises.</p>
+      <p>Are petrol stations quick to raise prices and slow to cut them? For diesel, cuts arrive about a week late, and three weeks late when prices jumped in 2022 and 2026. In the end they arrive in full.</p>
       <p class="tools">Python, Tableau</p>
       <div class="project-links">
         <a href="/fuel-prices/">Project page</a>
-        <a href="https://public.tableau.com/app/profile/jos.nunes7914/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener">Dashboard</a>
+        <a href="https://public.tableau.com/app/profile/josepnunes/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener">Dashboard</a>
         <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener">Code</a>
       </div>
     </div>

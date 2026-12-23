@@ -5,37 +5,41 @@ title: Fuel Prices in Portugal | José Sá Nunes
 
 <p class="back-link"><a href="/#projects">&larr; Back to projects</a></p>
 
-<h1 class="page-title">Fuel Prices in Portugal</h1>
+<h1 class="page-title">Do fuel prices fall as fast as they rise?</h1>
 
 <p class="page-lead">
-People say petrol stations are quick to raise prices and slow to cut them. I tested it with weekly data from 2019 to 2026. Cuts take a week or two longer to arrive, but in the end stations pass on about the same.
+People say petrol stations are quick to raise prices and slow to cut them. I tested it with weekly data from 2019 to 2026. For diesel it is partly true: cuts arrive later, mostly when prices are jumping around, but in the end they arrive in full.
 </p>
 
 <div class="project-links page-links">
-  <a href="https://public.tableau.com/app/profile/jos.nunes7914/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener">Tableau dashboard</a>
+  <a href="https://public.tableau.com/app/profile/josepnunes/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener">Tableau dashboard</a>
   <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener">Code and data</a>
 </div>
 
 <h2>Rises and cuts</h2>
 
-<p>When the cost of diesel goes up by 1 cent, the pump price ends up 0.90 cents higher. When it goes down by 1 cent, it ends up 0.85 cents lower. That difference is not statistically significant (p = 0.37). For gasoline it is 0.78 both ways.</p>
+<p>In most years, cuts in diesel are about a week late. In 2022 and 2026, when prices jumped, it took about three weeks. If diesel gets 5 cents cheaper in a year like that, the delay costs up to 60 cents on a 50 litre tank. For gasoline I found no clear difference.</p>
 
-<img class="figure" loading="lazy" src="/fuel-prices/pass_through.png" alt="Change in the diesel pump price in the weeks after a 1 cent change in cost">
+<img class="figure" loading="lazy" src="/fuel-prices/rises_and_cuts.png" alt="Change in the diesel pump price in the weeks after a 1 cent change in cost, in 2022 and 2026 and in the other years">
 
-<p>Against crude oil, diesel does rise more than it falls, but that comes from 2022, when refined diesel became scarce. Without that year the difference is no longer significant.</p>
+<h2>What is in a litre of diesel</h2>
 
-<h2>Half the price is tax</h2>
+<p>At the end of September a litre cost 2.19 euros, and 39% of it was tax. The petrol station part has stayed around 14 cents since 2019. The part that grew the most is refining, biofuel and transport, from 12 cents in 2019 to 41 in 2026.</p>
 
-<p>Taxes are 49% of the price of diesel. They are also why it costs 12 cents per litre more than in Spain. Before taxes, Portugal is 2 cents cheaper.</p>
+<img class="figure" loading="lazy" src="/fuel-prices/litre_of_diesel.png" alt="Price of a litre of diesel split into crude oil, refining, petrol station and taxes, 2019 to 2026">
 
-<img class="figure" loading="lazy" src="/fuel-prices/diesel_litre.png" alt="Price of a litre of diesel split into crude oil, refining and margins, and taxes, 2019 to 2026">
+<h2>Why it is cheaper in Spain</h2>
+
+<p>Tax. In 2026 diesel cost 23 cents more in Portugal, but before taxes it was 6 cents cheaper. The small gap in 2022 is misleading, because Spain's 20 cent discount is not in the data.</p>
+
+<img class="figure" loading="lazy" src="/fuel-prices/portugal_spain.png" alt="Difference in the price of diesel between Portugal and Spain by year, at the pump and before taxes">
 
 <h2>Next Monday's price</h2>
 
-<p>Pump prices change on Mondays, based on the week before. My model predicts the change in diesel with an average error of 1.1 cents, against 3 cents if you assume the price stays the same. I tested it on 91 weeks of 2025 and 2026 that it had not seen.</p>
+<p>Pump prices change on Mondays. With what is known on Friday, my model misses the change in diesel by 0.85 cents on average, against 3 cents if you assume the price stays the same. I tested it on 91 weeks of 2025 and 2026 that it had not seen.</p>
 
 <h2>Data</h2>
 
-<p>Pump prices from the European Commission's Weekly Oil Bulletin, reference costs from ENSE, and crude oil and exchange rates from FRED, up to September 2026. The cost in the first chart is the ENSE reference price, a benchmark and not what each company really pays. The regressions and robustness checks are on <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener">GitHub</a>.</p>
+<p>Pump prices from the European Commission's Weekly Oil Bulletin, reference prices from ENSE, and crude oil and exchange rates from FRED, up to September 2026. The cost is the ENSE reference price, a benchmark and not what each company really pays. The model and the checks are on <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener">GitHub</a>.</p>
 
 <p class="disclaimer">Personal project using public data. Views are my own.</p>
