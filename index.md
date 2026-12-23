@@ -27,7 +27,7 @@ title: José Sá Nunes
 </div>
 
 <p class="blurb">
-I work in energy regulation at ERSE. I'm interested in energy markets, macroeconomics and finance. Here you'll find my data projects and the papers I wrote during my degree.
+I am an Economics graduate from Nova SBE. My main interests are in Macroeconomics and Finance. Here you will find my projects and research.
 </p>
 
 <h2 id="projects">Projects</h2>
@@ -101,7 +101,8 @@ I work in energy regulation at ERSE. I'm interested in energy markets, macroecon
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  // Email: copy the address and show it (many people have no mail app, so mailto alone does nothing)
+
+  // Copy email on click
   document.querySelectorAll(".email-link").forEach(function (el) {
     el.addEventListener("click", function () {
       var addr = "jose.sanunes@outlook.com";
@@ -112,6 +113,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // Show or hide summaries
   document.querySelectorAll(".clickable-paper").forEach(function (el) {
     el.style.cursor = "pointer";
     el.addEventListener("click", function () {
@@ -122,5 +124,6 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
+
 });
 </script>
