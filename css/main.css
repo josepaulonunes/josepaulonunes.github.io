@@ -373,19 +373,9 @@ ul.papers li strong {
   font-size: 0.95em;
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4em;
-  margin-bottom: 0.7em;
-}
-
-.tags span {
-  font-size: 0.78em;
-  padding: 0.15em 0.6em;
-  border-radius: 999px;
-  background: #eef3f9;
-  color: #34506f;
+.project-body .tools {
+  color: #777;
+  font-size: 0.88em;
 }
 
 .project-links {

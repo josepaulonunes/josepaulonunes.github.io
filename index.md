@@ -35,29 +35,29 @@ I am an Economics graduate from Nova SBE. My main interests are in Macroeconomic
 <div class="projects">
 
   <div class="project-card">
-    <a href="/electricity-tracker/" class="project-thumb"><img src="/electricity-tracker/card.png" alt="Average electricity price by hour of the day in Portugal: flat in 2019, very low at midday and high in the evening in 2025"></a>
+    <a href="/electricity-tracker/" class="project-thumb"><img src="/electricity-tracker/card.png" alt="Hourly prices in 26 European markets on one day, with negative prices in blue"></a>
     <div class="project-body">
     <h3><a href="/electricity-tracker/">Electricity Prices in Europe</a></h3>
-      <p>Solar is making midday power cheap and evenings expensive. I track day-ahead prices in 26 European markets every day to see how far it goes: hours with a negative price went from 829 in 2019 to 7,744 in 2025, and solar now earns about half the average price in most countries. Comes with a live map of tomorrow's prices.</p>
-      <div class="tags"><span>Python</span><span>SQL</span><span>pandas</span><span>statsmodels</span><span>Streamlit</span><span>Plotly</span><span>GitHub Actions</span></div>
+      <p>Hourly prices in 26 European markets since 2019, updated every day. In 2026 Spain had 725 hours with a price below zero, and solar earns about half the average price in most countries.</p>
+      <p class="tools">Python, SQL, Streamlit, GitHub Actions</p>
       <div class="project-links">
-        <a href="/electricity-tracker/"><i class="fa-solid fa-file-lines"></i> Project page</a>
-        <a href="https://european-electricity-tracker.streamlit.app/" target="_blank" rel="noopener"><i class="fa-solid fa-chart-line"></i> Live app</a>
-        <a href="https://github.com/josepaulonunes/european-electricity-tracker" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        <a href="/electricity-tracker/">Project page</a>
+        <a href="https://european-electricity-tracker.streamlit.app/" target="_blank" rel="noopener">Live app</a>
+        <a href="https://github.com/josepaulonunes/european-electricity-tracker" target="_blank" rel="noopener">Code</a>
       </div>
     </div>
   </div>
 
   <div class="project-card">
-    <a href="/fuel-prices/" class="project-thumb"><img src="/fuel-prices/thumbnail.jpg" alt="Fuel prices in Portugal dashboard"></a>
+    <a href="/fuel-prices/" class="project-thumb"><img src="/fuel-prices/card.png" alt="Price of a litre of diesel split into crude oil, refining and margins, and taxes"></a>
     <div class="project-body">
       <h3><a href="/fuel-prices/">Fuel Prices in Portugal</a></h3>
-      <p>Do pump prices rise faster than they fall? Weekly gasoline and diesel prices in Portugal since 2019, from crude oil to the pump, compared with Spain, plus a forecast for next Monday.</p>
-      <div class="tags"><span>Python</span><span>pandas</span><span>statsmodels</span><span>Tableau</span></div>
+      <p>Are petrol stations quick to raise prices and slow to cut them? With weekly data since 2019, cuts take a bit longer to arrive but end up about the same size as rises.</p>
+      <p class="tools">Python, Tableau</p>
       <div class="project-links">
-        <a href="/fuel-prices/"><i class="fa-solid fa-file-lines"></i> Project page</a>
-        <a href="https://public.tableau.com/app/profile/jos.nunes7914/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
-        <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        <a href="/fuel-prices/">Project page</a>
+        <a href="https://public.tableau.com/app/profile/jos.nunes7914/viz/FuelpricesinPortugalvsBrent/Fuelpricesdashboard" target="_blank" rel="noopener">Dashboard</a>
+        <a href="https://github.com/josepaulonunes/fuel-prices-portugal" target="_blank" rel="noopener">Code</a>
       </div>
     </div>
   </div>
