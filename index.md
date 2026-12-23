@@ -38,7 +38,7 @@ I am an Economics graduate from Nova SBE. My main interests are in Macroeconomic
     <a href="/electricity-tracker/" class="project-thumb"><img src="/electricity-tracker/card.png" alt="Hourly prices in 26 European markets on one day, with negative prices in blue"></a>
     <div class="project-body">
     <h3><a href="/electricity-tracker/">Electricity Prices in Europe</a></h3>
-      <p>Hourly prices in 26 European markets since 2019, updated every day. In 2026 Spain had 725 hours with a price below zero, and solar earns about half the average price in most countries.</p>
+      <p>Hourly prices in 26 European markets since 2019, updated every day. In 2026 Spain had 725 hours with a price below zero, and solar earns a little more than half the average price in most countries.</p>
       <p class="tools">Python, SQL, Streamlit, GitHub Actions</p>
       <div class="project-links">
         <a href="/electricity-tracker/">Project page</a>

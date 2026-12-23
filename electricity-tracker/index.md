@@ -17,7 +17,7 @@ title: Electricity Prices in Europe | José Sá Nunes
 <h1 class="page-title">Electricity Prices in Europe</h1>
 
 <p class="page-lead">
-Hourly wholesale prices in 26 markets since 2019. Prices below zero used to be a problem of the north. In 2026 Spain had the most, with 725 hours, and in 2023 it had none.
+Hourly wholesale prices in 26 markets since 2019. In 2026 Spain had 725 hours with a price below zero, more than any other. In 2023 it had none.
 </p>
 
 <div class="project-links page-links">
@@ -96,15 +96,17 @@ fetch(file)
   .catch(() => { document.getElementById("price-note").textContent = "The latest prices could not be loaded. You can still see them in the app."; });
 </script>
 
-<h2>Negative prices moved south</h2>
+<h2>More hours below zero in the south</h2>
 
 <p>A price below zero means producers pay to sell their power. From 2025 to 2026 it went from 555 to 725 hours in Spain, from 200 to 581 in Portugal and from 115 to 522 in Greece. In the Nordic and Baltic markets, together, it fell from 1,847 to 539.</p>
 
+<p>In the south most of these prices are only just below zero. Counting only the ones below -1 €/MWh, Portugal and Greece still go up, but Spain goes down.</p>
+
 <img class="figure" loading="lazy" src="/electricity-tracker/negative_hours.png" alt="Hours with a negative price in each country in 2025 and 2026">
 
-<h2>Solar earns about half the average price</h2>
+<h2>Solar earns a little more than half the average price</h2>
 
-<p>Solar panels all produce at the same hours, so they push down the price they sell at. In 2019 they earned between 92% and 102% of the average price. In 2026 it is 50% to 63% in most countries, and 81% in Northern Italy. Grey lines are the other countries.</p>
+<p>Solar panels all produce at the same hours, so they push down the price they sell at. In 2019 they earned between 92% and 102% of the average price. In 2026 it is 50% to 63% in most countries. Northern Italy (81%) and Finland (72%) are higher.</p>
 
 <img class="figure" loading="lazy" src="/electricity-tracker/solar_capture.png" alt="Price earned by solar as a share of the average price, 2019 to 2026">
 
