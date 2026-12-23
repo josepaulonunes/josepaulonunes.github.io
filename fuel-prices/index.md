@@ -8,7 +8,7 @@ title: Fuel Prices in Portugal | José Sá Nunes
 <h1 class="page-title">Do fuel prices fall as fast as they rise?</h1>
 
 <p class="page-lead">
-People say petrol stations are quick to raise prices and slow to cut them. I tested it with weekly data from 2019 to 2026. For diesel it is partly true: cuts arrive later, mostly when prices are jumping around, but in the end they arrive in full.
+People say petrol stations are quick to raise prices and slow to cut them. I tested it with weekly data from 2019 to 2026. For diesel it is partly true: cuts arrive later, mostly when prices are jumping around, but in the end almost all of it arrives.
 </p>
 
 <div class="project-links page-links">
