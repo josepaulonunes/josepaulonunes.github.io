@@ -17,7 +17,7 @@ title: Electricity Prices in Europe | José Sá Nunes
 <h1 class="page-title">Electricity Prices in Europe</h1>
 
 <p class="page-lead">
-Hourly wholesale prices in 26 markets since 2019. In 2026 Spain had 725 hours with a price below zero, more than any other. In 2023 it had none.
+Electricity has a different price every hour, and sometimes it goes below zero. I follow 26 European markets, with data since 2019.
 </p>
 
 <div class="project-links page-links">
@@ -98,9 +98,9 @@ fetch(file)
 
 <h2>More hours below zero in the south</h2>
 
-<p>A price below zero means producers pay to sell their power. From 2025 to 2026 it went from 555 to 725 hours in Spain, from 200 to 581 in Portugal and from 115 to 522 in Greece. In the Nordic and Baltic markets, together, it fell from 1,847 to 539.</p>
+<p>A price below zero means producers pay to sell their power. From 2025 to 2026 it went from 555 to 725 hours in Spain, from 200 to 581 in Portugal and from 115 to 522 in Greece. In 2023 none of the three had any.</p>
 
-<p>In the south most of these prices are only just below zero. Counting only the ones below -1 €/MWh, Portugal and Greece still go up, but Spain goes down.</p>
+<p>Most are only just below zero. Counting only the ones below -1 €/MWh, Portugal and Greece still go up, but Spain goes down. The Nordic and Baltic markets had far fewer than in 2025, but one year is not a trend.</p>
 
 <img class="figure" loading="lazy" src="/electricity-tracker/negative_hours.png" alt="Hours with a negative price in each country in 2025 and 2026">
 
