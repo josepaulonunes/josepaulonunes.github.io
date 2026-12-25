@@ -35,6 +35,19 @@ I am an Economics graduate from Nova SBE. My main interests are in Macroeconomic
 <div class="projects">
 
   <div class="project-card">
+    <a href="/equity-valuation/" class="project-thumb"><img src="/equity-valuation/card.png" alt="Bear to bull value of seven companies as a percentage of the share price"></a>
+    <div class="project-body">
+      <h3><a href="/equity-valuation/">Equity Valuation</a></h3>
+      <p>Excel models of seven listed companies, each with the method that fits the business. My base case is below the share price in all of them, by 8% in JPMorgan and by half in Cameco.</p>
+      <p class="tools">Excel</p>
+      <div class="project-links">
+        <a href="/equity-valuation/">Project page</a>
+        <a href="https://github.com/josepaulonunes/equity-valuation" target="_blank" rel="noopener">Models</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-card">
     <a href="/electricity-tracker/" class="project-thumb"><img src="/electricity-tracker/card.png" alt="Hourly prices in 26 European markets on one day, with negative prices in blue"></a>
     <div class="project-body">
     <h3><a href="/electricity-tracker/">Electricity Prices in Europe</a></h3>
