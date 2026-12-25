@@ -491,6 +491,41 @@ img.figure {
   margin: 0.5em 0 1em;
 }
 
+.table-box {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  font-size: 0.95em;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.5em 0.9em;
+  text-align: right;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table th:first-child,
+.data-table td:first-child {
+  text-align: left;
+}
+
+.data-table th {
+  color: #222;
+}
+
+@media (max-width: 600px) {
+  .data-table th,
+  .data-table td {
+    padding: 0.5em 0.45em;
+  }
+}
+
 .disclaimer {
   margin-top: 2.5em;
   font-size: 0.88em;
